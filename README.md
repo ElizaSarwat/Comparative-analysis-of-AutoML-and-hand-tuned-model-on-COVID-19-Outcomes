@@ -1,0 +1,1 @@
+# Comparative-analysis-of-AutoML-and-hand-tuned-model-on-COVID-19-Outcomes
